@@ -6,8 +6,57 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A10000182F85449500278798 /* DopamineDetoxPetMonitor.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A10000012F85449500278798 /* DopamineDetoxPetMonitor.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A10000192F85449500278798 /* DopamineDetoxPetShield.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A10000022F85449500278798 /* DopamineDetoxPetShield.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B10000182F85449500278798 /* DopamineDetoxPetWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B10000012F85449500278798 /* DopamineDetoxPetWidget.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000232F85449500278798 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F9C57BF2F85449500278798 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000212F85449500278798;
+			remoteInfo = DopamineDetoxPetMonitor;
+		};
+		A10000252F85449500278798 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F9C57BF2F85449500278798 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000222F85449500278798;
+			remoteInfo = DopamineDetoxPetShield;
+		};
+		B10000232F85449500278798 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F9C57BF2F85449500278798 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B10000212F85449500278798;
+			remoteInfo = DopamineDetoxPetWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000172F85449500278798 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000182F85449500278798 /* DopamineDetoxPetMonitor.appex in Embed App Extensions */,
+				A10000192F85449500278798 /* DopamineDetoxPetShield.appex in Embed App Extensions */,
+				B10000182F85449500278798 /* DopamineDetoxPetWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		9F9C57C72F85449500278798 /* DopamineDetoxPet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DopamineDetoxPet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000012F85449500278798 /* DopamineDetoxPetMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DopamineDetoxPetMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000022F85449500278798 /* DopamineDetoxPetShield.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DopamineDetoxPetShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000012F85449500278798 /* DopamineDetoxPetWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DopamineDetoxPetWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +65,46 @@
 			path = DopamineDetoxPet;
 			sourceTree = "<group>";
 		};
+		A10000032F85449500278798 /* DopamineDetoxPetMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DopamineDetoxPetMonitor;
+			sourceTree = "<group>";
+		};
+		A10000042F85449500278798 /* DopamineDetoxPetShield */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DopamineDetoxPetShield;
+			sourceTree = "<group>";
+		};
+		B10000032F85449500278798 /* DopamineDetoxPetWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DopamineDetoxPetWidget;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9F9C57C42F85449500278798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000122F85449500278798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000152F85449500278798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000122F85449500278798 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +118,9 @@
 			isa = PBXGroup;
 			children = (
 				9F9C57C92F85449500278798 /* DopamineDetoxPet */,
+				A10000032F85449500278798 /* DopamineDetoxPetMonitor */,
+				A10000042F85449500278798 /* DopamineDetoxPetShield */,
+				B10000032F85449500278798 /* DopamineDetoxPetWidget */,
 				9F9C57C82F85449500278798 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +129,9 @@
 			isa = PBXGroup;
 			children = (
 				9F9C57C72F85449500278798 /* DopamineDetoxPet.app */,
+				A10000012F85449500278798 /* DopamineDetoxPetMonitor.appex */,
+				A10000022F85449500278798 /* DopamineDetoxPetShield.appex */,
+				B10000012F85449500278798 /* DopamineDetoxPetWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +146,14 @@
 				9F9C57C32F85449500278798 /* Sources */,
 				9F9C57C42F85449500278798 /* Frameworks */,
 				9F9C57C52F85449500278798 /* Resources */,
+				A10000172F85449500278798 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A10000242F85449500278798 /* PBXTargetDependency */,
+				A10000262F85449500278798 /* PBXTargetDependency */,
+				B10000242F85449500278798 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9F9C57C92F85449500278798 /* DopamineDetoxPet */,
@@ -69,6 +164,72 @@
 			productName = DopamineDetoxPet;
 			productReference = 9F9C57C72F85449500278798 /* DopamineDetoxPet.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A10000212F85449500278798 /* DopamineDetoxPetMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000362F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetMonitor" */;
+			buildPhases = (
+				A10000112F85449500278798 /* Sources */,
+				A10000122F85449500278798 /* Frameworks */,
+				A10000132F85449500278798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A10000032F85449500278798 /* DopamineDetoxPetMonitor */,
+			);
+			name = DopamineDetoxPetMonitor;
+			packageProductDependencies = (
+			);
+			productName = DopamineDetoxPetMonitor;
+			productReference = A10000012F85449500278798 /* DopamineDetoxPetMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A10000222F85449500278798 /* DopamineDetoxPetShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000372F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetShield" */;
+			buildPhases = (
+				A10000142F85449500278798 /* Sources */,
+				A10000152F85449500278798 /* Frameworks */,
+				A10000162F85449500278798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A10000042F85449500278798 /* DopamineDetoxPetShield */,
+			);
+			name = DopamineDetoxPetShield;
+			packageProductDependencies = (
+			);
+			productName = DopamineDetoxPetShield;
+			productReference = A10000022F85449500278798 /* DopamineDetoxPetShield.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B10000212F85449500278798 /* DopamineDetoxPetWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10000362F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetWidget" */;
+			buildPhases = (
+				B10000112F85449500278798 /* Sources */,
+				B10000122F85449500278798 /* Frameworks */,
+				B10000132F85449500278798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B10000032F85449500278798 /* DopamineDetoxPetWidget */,
+			);
+			name = DopamineDetoxPetWidget;
+			packageProductDependencies = (
+			);
+			productName = DopamineDetoxPetWidget;
+			productReference = B10000012F85449500278798 /* DopamineDetoxPetWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +242,15 @@
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					9F9C57C62F85449500278798 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					A10000212F85449500278798 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					A10000222F85449500278798 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					B10000212F85449500278798 = {
 						CreatedOnToolsVersion = 26.4;
 					};
 				};
@@ -100,12 +270,35 @@
 			projectRoot = "";
 			targets = (
 				9F9C57C62F85449500278798 /* DopamineDetoxPet */,
+				A10000212F85449500278798 /* DopamineDetoxPetMonitor */,
+				A10000222F85449500278798 /* DopamineDetoxPetShield */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		9F9C57C52F85449500278798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000132F85449500278798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000162F85449500278798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000132F85449500278798 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +315,46 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A10000112F85449500278798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000142F85449500278798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000112F85449500278798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000242F85449500278798 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000212F85449500278798 /* DopamineDetoxPetMonitor */;
+			targetProxy = A10000232F85449500278798 /* PBXContainerItemProxy */;
+		};
+		A10000262F85449500278798 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000222F85449500278798 /* DopamineDetoxPetShield */;
+			targetProxy = A10000252F85449500278798 /* PBXContainerItemProxy */;
+		};
+		B10000242F85449500278798 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B10000212F85449500278798 /* DopamineDetoxPetWidget */;
+			targetProxy = B10000232F85449500278798 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		9F9C57D22F85449700278798 /* Debug */ = {
@@ -251,6 +483,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPet/DopamineDetoxPet.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
@@ -270,7 +503,6 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -283,6 +515,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPet/DopamineDetoxPet.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
@@ -302,7 +535,180 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A10000322F85449500278798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetMonitor/DopamineDetoxPetMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetMonitor-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000332F85449500278798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetMonitor/DopamineDetoxPetMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetMonitor-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A10000342F85449500278798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetShield/DopamineDetoxPetShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetShield-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Shield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000352F85449500278798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetShield/DopamineDetoxPetShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetShield-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Shield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B10000322F85449500278798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetWidget/DopamineDetoxPetWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetWidget-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B10000332F85449500278798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = DopamineDetoxPetWidget/DopamineDetoxPetWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GW7VF7ZU9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configs/DopamineDetoxPetWidget-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Murugeshvarun.DopamineDetoxPet.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +733,33 @@
 			buildConfigurations = (
 				9F9C57D52F85449700278798 /* Debug */,
 				9F9C57D62F85449700278798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000362F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000322F85449500278798 /* Debug */,
+				A10000332F85449500278798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000372F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000342F85449500278798 /* Debug */,
+				A10000352F85449500278798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10000362F85449500278798 /* Build configuration list for PBXNativeTarget "DopamineDetoxPetWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000322F85449500278798 /* Debug */,
+				B10000332F85449500278798 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

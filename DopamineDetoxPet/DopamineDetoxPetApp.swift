@@ -12,14 +12,23 @@ import SwiftData
 struct DopamineDetoxPetApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Pet.self,
+            DailyLog.self,
+            AppConfig.self,
         ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
+        let persistentConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
+        let inMemoryConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
 
         do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
+            return try ModelContainer(for: schema, configurations: [persistentConfiguration])
         } catch {
-            fatalError("Could not create ModelContainer: \(error)")
+            assertionFailure("Falling back to in-memory store after SwiftData failed to open the persistent store: \(error)")
+
+            do {
+                return try ModelContainer(for: schema, configurations: [inMemoryConfiguration])
+            } catch {
+                fatalError("Could not create any ModelContainer: \(error)")
+            }
         }
     }()
 
